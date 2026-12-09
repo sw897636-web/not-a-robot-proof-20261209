@@ -13,8 +13,8 @@ import os
 import sys
 
 LINE = (
-    "I locked myself out in a towel once and proved I lived there "
-    "by naming all four houseplants."
+    "Locked out in a towel, I proved I lived there by naming all four "
+    "houseplants, including Kevin, who's dead but still gets watered."
 )
 
 
